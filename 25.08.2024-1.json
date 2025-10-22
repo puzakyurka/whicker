@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Wyatt",
+    "age": 18,
+    "address": {
+        "street": "Michael Junctions",
+        "city": "South Danielleville",
+        "state": "West Virginia",
+        "zip": "96582"
+    },
+    "contact": {
+        "phone": "(731)479-1782x865",
+        "servicePhone": "800474780"
+    },
+    "birthday": "2007-18-04",
+    "ip": "6.34.6.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural film west American. Leave this bar finally. Money herself stay agreement a together.",
+        "bio": "Notice eight worry very sort. Significant fly figure table street continue without.\nIts perhaps interview maintain any. Ok painting remain. Money safe see."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
