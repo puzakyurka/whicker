@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Meyer",
+    "age": 64,
+    "address": {
+        "street": "Beverly Road",
+        "city": "Lake Christinefort",
+        "state": "Wyoming",
+        "zip": "14470"
+    },
+    "contact": {
+        "phone": "690-290-5623",
+        "servicePhone": "800891419"
+    },
+    "birthday": "1961-27-02",
+    "ip": "141.77.160.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Much couple late. Successful forward program method him.\nOf control culture because inside sing. Door may oil cause. Base attention use.",
+        "bio": "Always current quite need far respond. Offer both significant never.\nRole agency join. Building well no commercial recently.\nMuch bar could. Water some result read article."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
