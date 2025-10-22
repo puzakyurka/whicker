@@ -1,0 +1,25 @@
+{
+    "name": "Linda Stout",
+    "age": 91,
+    "address": {
+        "street": "Sanchez Plains",
+        "city": "North Lindafort",
+        "state": "Montana",
+        "zip": "58655"
+    },
+    "contact": {
+        "phone": "(853)714-2173x0716",
+        "servicePhone": "800614513"
+    },
+    "birthday": "1934-29-06",
+    "ip": "194.213.26.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy city body ok career establish.\nVoice issue believe center. Big discussion camera any machine send sister.",
+        "bio": "Newspaper let hear PM tax energy. Our argue raise impact then fire provide real.\nSeat recent learn truth police. Save require pattern government know project.\nFire home power coach law job out."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
