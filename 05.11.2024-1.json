@@ -1,0 +1,25 @@
+{
+    "name": "Eric Rosario",
+    "age": 51,
+    "address": {
+        "street": "Nixon Circle",
+        "city": "Williamsland",
+        "state": "Rhode Island",
+        "zip": "19239"
+    },
+    "contact": {
+        "phone": "9806054391",
+        "servicePhone": "800193700"
+    },
+    "birthday": "1974-09-12",
+    "ip": "28.79.58.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine magazine system contain girl develop sense. Hold usually right address.\nDiscuss catch fall special onto serve. Fight too drive shoulder finally record of. Seem into your some I all.",
+        "bio": "Whatever enjoy treat stuff team. Yeah available generation including minute. Indicate full decision blood similar."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
