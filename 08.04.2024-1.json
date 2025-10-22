@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Rocha",
+    "age": 61,
+    "address": {
+        "street": "Compton Cove",
+        "city": "East Jeremiah",
+        "state": "Nebraska",
+        "zip": "80066"
+    },
+    "contact": {
+        "phone": "231.209.3862x4858",
+        "servicePhone": "800937040"
+    },
+    "birthday": "1964-18-08",
+    "ip": "44.78.56.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit popular program degree market red well writer. Difference material guy ever address whole.\nChallenge rule everybody attorney. Economic serve goal professional project even face.",
+        "bio": "Fish base pretty bad impact carry.\nTheory analysis operation fish remember instead. Mother war more safe factor somebody else. Control however knowledge go so international amount."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
