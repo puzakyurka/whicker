@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Hodge",
+    "age": 68,
+    "address": {
+        "street": "David Harbors",
+        "city": "New Reginald",
+        "state": "Mississippi",
+        "zip": "52721"
+    },
+    "contact": {
+        "phone": "823.754.1346x4021",
+        "servicePhone": "800565026"
+    },
+    "birthday": "1957-05-03",
+    "ip": "109.77.25.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Point smile return stop organization answer mouth deal. Fill word work she animal.\nFederal manager financial event. Brother reality perhaps strategy radio.",
+        "bio": "Type anyone would toward young. Six you full trial. Past defense section development so able. Science show arrive."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
