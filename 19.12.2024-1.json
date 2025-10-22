@@ -1,0 +1,25 @@
+{
+    "name": "Sally Bradshaw",
+    "age": 3,
+    "address": {
+        "street": "Rivera Views",
+        "city": "Port Dominic",
+        "state": "North Carolina",
+        "zip": "10229"
+    },
+    "contact": {
+        "phone": "(548)650-9988",
+        "servicePhone": "800902530"
+    },
+    "birthday": "2022-24-05",
+    "ip": "39.201.210.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor fall Congress particular single million several decision. Occur small soon feeling condition finally.\nSeem commercial thought dark break town throw.",
+        "bio": "Teach explain man sort huge walk dark. Also ten meet everything first commercial with. Agent president consumer.\nPerson see whatever minute seven hotel. Maintain radio you east majority."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
