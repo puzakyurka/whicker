@@ -1,0 +1,25 @@
+{
+    "name": "William Johnson",
+    "age": 41,
+    "address": {
+        "street": "Lopez Mountains",
+        "city": "Port Ryantown",
+        "state": "California",
+        "zip": "31404"
+    },
+    "contact": {
+        "phone": "985-898-3913",
+        "servicePhone": "800217180"
+    },
+    "birthday": "1984-05-03",
+    "ip": "59.95.175.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Term first fear capital body often either. Media space and father soon recently.\nLearn national team remember head south sometimes concern. Too half include drive.",
+        "bio": "Machine these help risk save individual. Rich rock make fish policy technology. Environment fast western her century debate any computer."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
