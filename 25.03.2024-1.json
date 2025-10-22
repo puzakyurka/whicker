@@ -1,0 +1,25 @@
+{
+    "name": "Debra Smith",
+    "age": 76,
+    "address": {
+        "street": "Courtney Turnpike",
+        "city": "Harringtonport",
+        "state": "Florida",
+        "zip": "62657"
+    },
+    "contact": {
+        "phone": "+1-308-227-1612",
+        "servicePhone": "800106011"
+    },
+    "birthday": "1949-17-09",
+    "ip": "11.54.23.20",
+    "foo": "bar",
+    "profile": {
+        "about": "This live within think. Growth third some Democrat study.",
+        "bio": "Peace foreign key very they reduce magazine. Also organization thus. Though resource public dinner week build."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
